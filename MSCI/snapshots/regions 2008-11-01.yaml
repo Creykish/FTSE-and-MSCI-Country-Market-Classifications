@@ -1,0 +1,292 @@
+regions_as_of: 2008-11-01
+provider: MSCI
+countries:
+  Canada: CAN
+  USA: USA
+  Austria: AUT
+  Belgium: BEL
+  Denmark: DNK
+  Finland: FIN
+  France: FRA
+  Germany: DEU
+  Ireland: IRL
+  Israel: ISR
+  Italy: ITA
+  Netherlands: NLD
+  Norway: NOR
+  Portugal: PRT
+  Spain: ESP
+  Sweden: SWE
+  Switzerland: CHE
+  UK: GBR
+  Australia: AUS
+  Hong Kong: HKG
+  Japan: JPN
+  New Zealand: NZL
+  Singapore: SGP
+  Brazil: BRA
+  Chile: CHL
+  Colombia: COL
+  Mexico: MEX
+  Peru: PER
+  Czech Republic: CZE
+  Egypt: EGY
+  Greece: GRC
+  Hungary: HUN
+  Kuwait: KWT
+  Poland: POL
+  Qatar: QAT
+  Saudi Arabia: SAU
+  South Africa: ZAF
+  Turkey: TUR
+  UAE: ARE
+  China: CHN
+  India: IND
+  Indonesia: IDN
+  Korea: KOR
+  Malaysia: MYS
+  Philippines: PHL
+  Taiwan: TWN
+  Thailand: THA
+  Bahrain: BHR
+  Benin: BEN
+  Burkina Faso: BFA
+  Croatia: HRV
+  Guinea-Bissau: GNB
+  Iceland: ISL
+  Ivory Coast: CIV
+  Jordan: JOR
+  Kazakhstan: KAZ
+  Kenya: KEN
+  Mali: MLI
+  Mauritius: MUS
+  Morocco: MAR
+  Niger: NER
+  Oman: OMN
+  Senegal: SEN
+  Serbia: SRB
+  Togo: TGO
+  Tunisia: TUN
+  Bangladesh: BGD
+  Pakistan: PAK
+  Sri Lanka: LKA
+  Vietnam: VNM
+  Estonia: EST
+  Latvia: LVA
+  Lithuania: LTU
+  Romania: ROU
+  Slovenia: SVN
+  Argentina: ARG
+  Jamaica: JAM
+  Panama: PAN
+  Trinidad and Tobago: TTO
+  Bosnia and Herzegovina: BIH
+  Bulgaria: BGR
+  Lebanon: LBN
+  Malta: MLT
+  Nigeria: NGA
+  Palestine: PSE
+  Ukraine: UKR
+  Zimbabwe: ZWE
+  Russia: RUS
+  Venezuela: VEN
+regions:
+- name: AMERICAS
+  type: MSCI Geographic
+  countries:
+  - Canada
+  - USA
+  - Brazil
+  - Chile
+  - Colombia
+  - Mexico
+  - Peru
+  - Argentina
+  - Jamaica
+  - Panama
+  - Trinidad and Tobago
+- name: EMEA
+  type: MSCI Geographic
+  countries:
+  - Austria
+  - Belgium
+  - Denmark
+  - Finland
+  - France
+  - Germany
+  - Ireland
+  - Israel
+  - Italy
+  - Netherlands
+  - Norway
+  - Portugal
+  - Spain
+  - Sweden
+  - Switzerland
+  - UK
+  - Czech Republic
+  - Egypt
+  - Greece
+  - Hungary
+  - Kuwait
+  - Poland
+  - Qatar
+  - Saudi Arabia
+  - South Africa
+  - Turkey
+  - UAE
+  - Bahrain
+  - Benin
+  - Burkina Faso
+  - Croatia
+  - Guinea-Bissau
+  - Iceland
+  - Ivory Coast
+  - Jordan
+  - Kazakhstan
+  - Kenya
+  - Mali
+  - Mauritius
+  - Morocco
+  - Niger
+  - Oman
+  - Senegal
+  - Serbia
+  - Togo
+  - Tunisia
+  - Estonia
+  - Latvia
+  - Lithuania
+  - Romania
+  - Slovenia
+  - Bosnia and Herzegovina
+  - Bulgaria
+  - Lebanon
+  - Malta
+  - Nigeria
+  - Palestine
+  - Ukraine
+  - Zimbabwe
+- name: APAC
+  type: MSCI Geographic
+  countries:
+  - Australia
+  - Hong Kong
+  - Japan
+  - New Zealand
+  - Singapore
+  - China
+  - India
+  - Indonesia
+  - Korea
+  - Malaysia
+  - Philippines
+  - Taiwan
+  - Thailand
+  - Bangladesh
+  - Pakistan
+  - Sri Lanka
+  - Vietnam
+- name: DEVELOPED_MARKETS
+  type: MSCI Market
+  countries:
+  - UK
+  - Sweden
+  - Greece
+  - Germany
+  - Norway
+  - Australia
+  - Canada
+  - Denmark
+  - Hong Kong
+  - Belgium
+  - Italy
+  - Portugal
+  - Singapore
+  - Ireland
+  - USA
+  - Switzerland
+  - France
+  - Netherlands
+  - Finland
+  - Japan
+  - New Zealand
+  - Spain
+  - Austria
+- name: EMERGING_MARKETS
+  type: MSCI Market
+  countries:
+  - Indonesia
+  - South Africa
+  - India
+  - Turkey
+  - Brazil
+  - Mexico
+  - Philippines
+  - Egypt
+  - Argentina
+  - Peru
+  - Israel
+  - Russia
+  - China
+  - Chile
+  - Korea
+  - Czech Republic
+  - Colombia
+  - Poland
+  - Hungary
+  - Taiwan
+  - Morocco
+  - Thailand
+  - Malaysia
+- name: FRONTIER_MARKETS
+  type: MSCI Market
+  countries:
+  - Kazakhstan
+  - Croatia
+  - Bahrain
+  - Oman
+  - Vietnam
+  - UAE
+  - Kenya
+  - Tunisia
+  - Nigeria
+  - Serbia
+  - Lebanon
+  - Jordan
+  - Sri Lanka
+  - Qatar
+  - Ukraine
+  - Bulgaria
+  - Mauritius
+  - Kuwait
+  - Trinidad and Tobago
+- name: ADVANCED_FRONTIER_MARKETS
+  type: MSCI Market
+  countries:
+  - Estonia
+  - Lithuania
+  - Romania
+  - Slovenia
+- name: STANDALONE_MARKETS
+  type: MSCI Market
+  countries:
+  - Bosnia and Herzegovina
+  - Ivory Coast
+  - Pakistan
+  - Latvia
+  - Burkina Faso
+  - Jamaica
+  - Iceland
+  - Senegal
+  - Mali
+  - Malta
+  - Benin
+  - Niger
+  - Saudi Arabia
+  - Guinea-Bissau
+  - Togo
+  - Panama
+  - Palestine
+  - Bangladesh
+  - Zimbabwe

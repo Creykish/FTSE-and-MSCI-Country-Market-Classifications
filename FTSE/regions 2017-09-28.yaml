@@ -1,0 +1,169 @@
+regions_as_of: 2017-09-28
+provider: FTSE
+
+countries:
+  Australia: AUS
+  Austria: AUT
+  Belgium: BEL
+  Luxembourg: LUX
+  Canada: CAN
+  Denmark: DNK
+  Finland: FIN
+  France: FRA
+  Germany: DEU
+  Hong Kong: HKG
+  Ireland: IRL
+  Israel: ISR
+  Italy: ITA
+  Japan: JPN
+  Netherlands: NLD
+  New Zealand: NZL
+  Norway: NOR
+  Poland: POL
+  Portugal: PRT
+  Singapore: SGP
+  South Korea: KOR
+  Spain: ESP
+  Sweden: SWE
+  Switzerland: CHE
+  UK: GBR
+  USA: USA
+
+  Brazil: BRA
+  Czech Republic: CZE
+  Greece: GRC
+  Hungary: HUN
+  Malaysia: MYS
+  Mexico: MEX
+  South Africa: ZAF
+  Taiwan: TWN
+  Thailand: THA
+  Türkiye: TUR
+
+  Chile: CHL
+  Colombia: COL
+  Egypt: EGY
+  India: IND
+  Indonesia: IDN
+  Philippines: PHL
+  Qatar: QAT
+  Peru: PER
+
+  Bahrain: BHR
+  Bangladesh: BGD
+  Botswana: BWA
+  Bulgaria: BGR
+  Côte d’Ivoire: CIV
+  Croatia: HRV
+  Cyprus: CYP
+  Estonia: EST
+  Ghana: GHA
+  Jordan: JOR
+  Kazakhstan: KAZ
+  Kenya: KEN
+  Latvia: LVA
+  Lithuania: LTU
+  Malta: MLT
+  Mauritius: MUS
+  Morocco: MAR
+  Nigeria: NGA
+  Oman: OMN
+  Romania: ROU
+  Serbia: SRB
+  Slovak Republic: SVK
+  Slovenia: SVN
+  Sri Lanka: LKA
+  Tunisia: TUN
+  Vietnam: VNM
+
+  # ✅ Argentina appears in the table → include it
+  Argentina: ARG
+
+
+regions:
+  - name: DEVELOPED_MARKETS
+    type: market
+    countries:
+      - Australia
+      - Austria
+      - Belgium
+      - Luxembourg
+      - Canada
+      - Denmark
+      - Finland
+      - France
+      - Germany
+      - Hong Kong
+      - Ireland
+      - Israel
+      - Italy
+      - Japan
+      - Netherlands
+      - New Zealand
+      - Norway
+      - Poland
+      - Portugal
+      - Singapore
+      - South Korea
+      - Spain
+      - Sweden
+      - Switzerland
+      - UK
+      - USA
+
+  - name: ADVANCED_EMERGING_MARKETS
+    type: market
+    countries:
+      - Brazil
+      - Czech Republic
+      - Greece
+      - Hungary
+      - Malaysia
+      - Mexico
+      - South Africa
+      - Taiwan
+      - Thailand
+      - Türkiye
+
+  - name: SECONDARY_EMERGING_MARKETS
+    type: market
+    countries:
+      - Chile
+      - Colombia
+      - Egypt
+      - India
+      - Indonesia
+      - Philippines
+      - Qatar
+      - Peru
+
+  - name: FRONTIER_MARKETS
+    type: market
+    countries:
+      - Argentina
+      - Bahrain
+      - Bangladesh
+      - Botswana
+      - Bulgaria
+      - Côte d’Ivoire
+      - Croatia
+      - Cyprus
+      - Estonia
+      - Ghana
+      - Jordan
+      - Kazakhstan
+      - Kenya
+      - Latvia
+      - Lithuania
+      - Malta
+      - Mauritius
+      - Morocco
+      - Nigeria
+      - Oman
+      - Romania
+      - Serbia
+      - Slovak Republic
+      - Slovenia
+      - Sri Lanka
+      - Tunisia
+      - Vietnam

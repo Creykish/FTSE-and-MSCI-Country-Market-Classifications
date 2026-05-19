@@ -1,0 +1,471 @@
+regions_as_of: 2026-05-19
+provider: MSCI
+
+countries:
+  Canada: CAN
+  USA: USA
+  Austria: AUT
+  Belgium: BEL
+  Denmark: DNK
+  Finland: FIN
+  France: FRA
+  Germany: DEU
+  Ireland: IRL
+  Israel: ISR
+  Italy: ITA
+  Netherlands: NLD
+  Norway: NOR
+  Portugal: PRT
+  Spain: ESP
+  Sweden: SWE
+  Switzerland: CHE
+  UK: GBR
+
+  Australia: AUS
+  Hong Kong: HKG
+  Japan: JPN
+  New Zealand: NZL
+  Singapore: SGP
+
+  Brazil: BRA
+  Chile: CHL
+  Colombia: COL
+  Mexico: MEX
+  Peru: PER
+
+  Czech Republic: CZE
+  Egypt: EGY
+  Greece: GRC
+  Hungary: HUN
+  Kuwait: KWT
+  Poland: POL
+  Qatar: QAT
+  Saudi Arabia: SAU
+  South Africa: ZAF
+  Turkey: TUR
+  UAE: ARE
+
+  China: CHN
+  India: IND
+  Indonesia: IDN
+  Korea: KOR
+  Malaysia: MYS
+  Philippines: PHL
+  Taiwan: TWN
+  Thailand: THA
+
+  Bahrain: BHR
+  Benin: BEN
+  Burkina Faso: BFA
+  Croatia: HRV
+  Guinea-Bissau: GNB
+  Iceland: ISL
+  Ivory Coast: CIV
+  Jordan: JOR
+  Kazakhstan: KAZ
+  Kenya: KEN
+  Mali: MLI
+  Mauritius: MUS
+  Morocco: MAR
+  Niger: NER
+  Oman: OMN
+  Senegal: SEN
+  Serbia: SRB
+  Togo: TGO
+  Tunisia: TUN
+
+  Bangladesh: BGD
+  Pakistan: PAK
+  Sri Lanka: LKA
+  Vietnam: VNM
+
+  Estonia: EST
+  Latvia: LVA
+  Lithuania: LTU
+  Romania: ROU
+  Slovenia: SVN
+
+  Argentina: ARG
+  Jamaica: JAM
+  Panama: PAN
+  Trinidad and Tobago: TTO
+
+  Bosnia and Herzegovina: BIH
+  Bulgaria: BGR
+  Lebanon: LBN
+  Malta: MLT
+  Nigeria: NGA
+  Palestine: PSE
+  Ukraine: UKR
+  Zimbabwe: ZWE
+
+  Russia: RUS
+  Venezuela: VEN
+
+
+regions:
+  # ------------------------
+  # Geographic regions
+  # ------------------------
+  - name: AMERICAS
+    type: MSCI Geographic
+    countries:
+      - Canada
+      - USA
+      - Brazil
+      - Chile
+      - Colombia
+      - Mexico
+      - Peru
+      - Argentina
+      - Jamaica
+      - Panama
+      - Trinidad and Tobago
+
+  - name: EMEA
+    type: MSCI Geographic
+    countries:
+      - Austria
+      - Belgium
+      - Denmark
+      - Finland
+      - France
+      - Germany
+      - Ireland
+      - Israel
+      - Italy
+      - Netherlands
+      - Norway
+      - Portugal
+      - Spain
+      - Sweden
+      - Switzerland
+      - UK
+      - Czech Republic
+      - Egypt
+      - Greece
+      - Hungary
+      - Kuwait
+      - Poland
+      - Qatar
+      - Saudi Arabia
+      - South Africa
+      - Turkey
+      - UAE
+      - Bahrain
+      - Benin
+      - Burkina Faso
+      - Croatia
+      - Guinea-Bissau
+      - Iceland
+      - Ivory Coast
+      - Jordan
+      - Kazakhstan
+      - Kenya
+      - Mali
+      - Mauritius
+      - Morocco
+      - Niger
+      - Oman
+      - Senegal
+      - Serbia
+      - Togo
+      - Tunisia
+      - Estonia
+      - Latvia
+      - Lithuania
+      - Romania
+      - Slovenia
+      - Bosnia and Herzegovina
+      - Bulgaria
+      - Lebanon
+      - Malta
+      - Nigeria
+      - Palestine
+      - Ukraine
+      - Zimbabwe
+
+  - name: APAC
+    type: MSCI Geographic
+    countries:
+      - Australia
+      - Hong Kong
+      - Japan
+      - New Zealand
+      - Singapore
+      - China
+      - India
+      - Indonesia
+      - Korea
+      - Malaysia
+      - Philippines
+      - Taiwan
+      - Thailand
+      - Bangladesh
+      - Pakistan
+      - Sri Lanka
+      - Vietnam
+
+  # ------------------------
+  # Market classifications
+  # ------------------------
+  - name: DEVELOPED_MARKETS
+    type: MSCI Market
+    countries:
+      - Canada
+      - USA
+      - Austria
+      - Belgium
+      - Denmark
+      - Finland
+      - France
+      - Germany
+      - Ireland
+      - Israel
+      - Italy
+      - Netherlands
+      - Norway
+      - Portugal
+      - Spain
+      - Sweden
+      - Switzerland
+      - UK
+      - Australia
+      - Hong Kong
+      - Japan
+      - New Zealand
+      - Singapore
+
+  - name: EMERGING_MARKETS
+    type: MSCI Market
+    countries:
+      - Brazil
+      - Chile
+      - Colombia
+      - Mexico
+      - Peru
+      - Czech Republic
+      - Egypt
+      - Greece
+      - Hungary
+      - Kuwait
+      - Poland
+      - Qatar
+      - Saudi Arabia
+      - South Africa
+      - Turkey
+      - UAE
+      - China
+      - India
+      - Indonesia
+      - Korea
+      - Malaysia
+      - Philippines
+      - Taiwan
+      - Thailand
+
+  - name: FRONTIER_MARKETS
+    type: MSCI Market
+    countries:
+      - Bahrain
+      - Benin
+      - Burkina Faso
+      - Croatia
+      - Guinea-Bissau
+      - Iceland
+      - Ivory Coast
+      - Jordan
+      - Kazakhstan
+      - Kenya
+      - Mali
+      - Mauritius
+      - Morocco
+      - Niger
+      - Oman
+      - Senegal
+      - Serbia
+      - Togo
+      - Tunisia
+      - Bangladesh
+      - Pakistan
+      - Sri Lanka
+      - Vietnam
+
+  - name: ADVANCED_FRONTIER_MARKETS
+    type: MSCI Market
+    countries:
+      - Estonia
+      - Latvia
+      - Lithuania
+      - Romania
+      - Slovenia
+
+  - name: STANDALONE_MARKETS
+    type: MSCI Market
+    countries:
+      - Argentina
+      - Jamaica
+      - Panama
+      - Trinidad and Tobago
+      - Bosnia and Herzegovina
+      - Bulgaria
+      - Lebanon
+      - Malta
+      - Nigeria
+      - Palestine
+      - Ukraine
+      - Zimbabwe
+
+changelog:
+  - countries: [Nigeria]
+    date: 2024-02-01
+    from: FRONTIER_MARKETS
+    to: STANDALONE_MARKETS
+
+  - countries: [Latvia]
+    date: 2023-08-01
+    from: STANDALONE_MARKETS
+    to: ADVANCED_FRONTIER_MARKETS
+
+  - countries: [Russia]
+    date: 2022-03-01
+    from: EMERGING_MARKETS
+    to: STANDALONE_MARKETS
+
+  - countries: [Argentina]
+    date: 2021-11-01
+    from: EMERGING_MARKETS
+    to: STANDALONE_MARKETS
+
+  - countries: [Pakistan]
+    date: 2021-11-01
+    from: EMERGING_MARKETS
+    to: FRONTIER_MARKETS
+
+  - countries: [Iceland]
+    date: 2021-05-01
+    from: STANDALONE_MARKETS
+    to: FRONTIER_MARKETS
+
+  - countries: [Lebanon]
+    date: 2021-02-01
+    from: FRONTIER_MARKETS
+    to: STANDALONE_MARKETS
+
+  - countries: [Kuwait]
+    date: 2020-11-01
+    from: FRONTIER_MARKETS
+    to: EMERGING_MARKETS
+
+  - countries: [Saudi Arabia]
+    date: 2019-05-01
+    from: STANDALONE_MARKETS
+    to: EMERGING_MARKETS
+
+  - countries: [Argentina]
+    date: 2019-05-01
+    from: FRONTIER_MARKETS
+    to: EMERGING_MARKETS
+
+  - countries: [Pakistan]
+    date: 2017-05-01
+    from: FRONTIER_MARKETS
+    to: EMERGING_MARKETS
+
+  - countries:
+      - Benin
+      - Burkina Faso
+      - Guinea-Bissau
+      - Ivory Coast
+      - Mali
+      - Niger
+      - Senegal
+      - Togo
+    date: 2016-11-01
+    from: STANDALONE_MARKETS
+    to: FRONTIER_MARKETS
+
+  - countries: [Bulgaria]
+    date: 2016-08-01
+    from: FRONTIER_MARKETS
+    to: STANDALONE_MARKETS
+
+  - countries: [Ukraine]
+    date: 2015-08-01
+    from: FRONTIER_MARKETS
+    to: STANDALONE_MARKETS
+
+  - countries: [Qatar, UAE]
+    date: 2014-05-01
+    from: FRONTIER_MARKETS
+    to: EMERGING_MARKETS
+
+  - countries: [Greece]
+    date: 2013-11-01
+    from: DEVELOPED_MARKETS
+    to: EMERGING_MARKETS
+
+  - countries: [Morocco]
+    date: 2013-11-01
+    from: EMERGING_MARKETS
+    to: FRONTIER_MARKETS
+
+  - countries: [Trinidad and Tobago]
+    date: 2011-05-01
+    from: FRONTIER_MARKETS
+    to: STANDALONE_MARKETS
+
+  - countries: [Israel]
+    date: 2010-05-01
+    from: EMERGING_MARKETS
+    to: DEVELOPED_MARKETS
+
+  - countries: [Bangladesh]
+    date: 2010-05-01
+    from: STANDALONE_MARKETS
+    to: FRONTIER_MARKETS
+
+  - countries: [Argentina]
+    date: 2009-05-01
+    from: EMERGING_MARKETS
+    to: FRONTIER_MARKETS
+
+  - countries: [Pakistan]
+    date: 2009-05-01
+    from: STANDALONE_MARKETS
+    to: FRONTIER_MARKETS
+
+  - countries: [Jordan]
+    date: 2008-11-01
+    from: EMERGING_MARKETS
+    to: FRONTIER_MARKETS
+
+  - countries: [Lithuania]
+    date: 2008-11-01
+    from: STANDALONE_MARKETS
+    to: ADVANCED_FRONTIER_MARKETS
+
+  - countries: [Serbia]
+    date: 2008-11-01
+    from: STANDALONE_MARKETS
+    to: FRONTIER_MARKETS
+
+  - countries: [Sri Lanka]
+    date: 2007-11-01
+    from: STANDALONE_MARKETS
+    to: FRONTIER_MARKETS
+
+  - countries: [Venezuela]
+    date: 2006-05-01
+    from: EMERGING_MARKETS
+    to: STANDALONE_MARKETS
+
+  - countries: [Greece]
+    date: 2001-05-01
+    from: EMERGING_MARKETS
+    to: DEVELOPED_MARKETS
+
+  - countries: [Portugal]
+    date: 1997-11-01
+    from: EMERGING_MARKETS
+    to: DEVELOPED_MARKETS

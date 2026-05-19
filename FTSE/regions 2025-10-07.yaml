@@ -1,0 +1,184 @@
+regions_as_of: 2025-10-07
+provider: FTSE
+
+
+countries:
+  Australia: AUS
+  Austria: AUT
+  Belgium: BEL
+  Luxembourg: LUX
+  Canada: CAN
+  Denmark: DNK
+  Finland: FIN
+  France: FRA
+  Germany: DEU
+  Hong Kong: HKG
+  Ireland: IRL
+  Israel: ISR
+  Italy: ITA
+  Japan: JPN
+  Netherlands: NLD
+  New Zealand: NZL
+  Norway: NOR
+  Poland: POL
+  Portugal: PRT
+  Singapore: SGP
+  South Korea: KOR
+  Spain: ESP
+  Sweden: SWE
+  Switzerland: CHE
+  UK: GBR
+  USA: USA
+
+  Brazil: BRA
+  Czech Republic: CZE
+  Greece: GRC
+  Hungary: HUN
+  Malaysia: MYS
+  Mexico: MEX
+  South Africa: ZAF
+  Taiwan: TWN
+  Thailand: THA
+  Türkiye: TUR
+
+  Chile: CHL
+  China: CHN
+  Colombia: COL
+  Egypt: EGY
+  Iceland: ISL
+  India: IND
+  Indonesia: IDN
+  Kuwait: KWT
+  Philippines: PHL
+  Qatar: QAT
+  Romania: ROU
+  Saudi Arabia: SAU
+  United Arab Emirates: ARE
+
+  Bahrain: BHR
+  Bangladesh: BGD
+  Botswana: BWA
+  Bulgaria: BGR
+  Côte d’Ivoire: CIV
+  Croatia: HRV
+  Cyprus: CYP
+  Estonia: EST
+  Ghana: GHA
+  Jordan: JOR
+  Kazakhstan: KAZ
+  Kenya: KEN
+  Latvia: LVA
+  Lithuania: LTU
+  Malta: MLT
+  Mauritius: MUS
+  Mongolia: MNG
+  Morocco: MAR
+  Oman: OMN
+  Pakistan: PAK
+  Palestine: PSE
+  Peru: PER
+  Republic of North Macedonia: MKD
+  Serbia: SRB
+  Slovak Republic: SVK
+  Slovenia: SVN
+  Sri Lanka: LKA
+  Tanzania: TZA
+  Tunisia: TUN
+  Vietnam: VNM
+
+
+regions:
+  - name: DEVELOPED_MARKETS
+    type: market
+    countries:
+      - Australia
+      - Austria
+      - Belgium
+      - Luxembourg
+      - Canada
+      - Denmark
+      - Finland
+      - France
+      - Germany
+      - Hong Kong
+      - Ireland
+      - Israel
+      - Italy
+      - Japan
+      - Netherlands
+      - New Zealand
+      - Norway
+      - Poland
+      - Portugal
+      - Singapore
+      - South Korea
+      - Spain
+      - Sweden
+      - Switzerland
+      - UK
+      - USA
+
+  - name: ADVANCED_EMERGING_MARKETS
+    type: market
+    countries:
+      - Brazil
+      - Czech Republic
+      - Greece     # pending promotion
+      - Hungary
+      - Malaysia
+      - Mexico
+      - South Africa
+      - Taiwan
+      - Thailand
+      - Türkiye
+
+  - name: SECONDARY_EMERGING_MARKETS
+    type: market
+    countries:
+      - Chile
+      - China
+      - Colombia
+      - Egypt
+      - Iceland
+      - India
+      - Indonesia
+      - Kuwait
+      - Philippines
+      - Qatar
+      - Romania
+      - Saudi Arabia
+      - United Arab Emirates
+
+  - name: FRONTIER_MARKETS
+    type: market
+    countries:
+      - Bahrain
+      - Bangladesh
+      - Botswana
+      - Bulgaria
+      - Côte d’Ivoire
+      - Croatia
+      - Cyprus
+      - Estonia
+      - Ghana
+      - Jordan
+      - Kazakhstan
+      - Kenya
+      - Latvia
+      - Lithuania
+      - Malta
+      - Mauritius
+      - Mongolia
+      - Morocco
+      - Oman
+      - Pakistan
+      - Palestine
+      - Peru
+      - Republic of North Macedonia
+      - Serbia
+      - Slovak Republic
+      - Slovenia
+      - Sri Lanka
+      - Tanzania
+      - Tunisia
+      - Vietnam   # pending promotion
